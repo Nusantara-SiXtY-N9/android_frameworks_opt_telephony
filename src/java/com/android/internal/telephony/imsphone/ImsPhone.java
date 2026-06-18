@@ -736,7 +736,7 @@ public class ImsPhone extends ImsPhoneBase {
         }
 
         // handle in-call MMI first if applicable
-        if (handleInCallMmiCommands(newDialString)) {
+        if (wrappedCallback == null && handleInCallMmiCommands(newDialString)) {
             return null;
         }
 
